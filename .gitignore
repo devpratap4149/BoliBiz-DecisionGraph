@@ -62,3 +62,10 @@ playwright-report/
 *.tmp
 *.temp
 *.bak
+
+
+# Local environment snapshot
+backend/installed_packages.txt
+
+# Large speech datasets and generated audio
+datasets/speech/

@@ -1,0 +1,36 @@
+
+{
+  "journey_id": "DEMO-JOURNEY-001",
+  "journey_name": "BoliBiz Demonstration Journey",
+  "notice": "Synthetic test rules only. Not official government eligibility criteria.",
+  "rules": [
+    {
+      "node_id": "DEMO-001",
+      "title": "Business type check",
+      "rule_id": "DEMO-RULE-001",
+      "version": "1.0",
+      "conditions": [
+        {
+          "fact_id": "business_type",
+          "equals": "manufacturing"
+        }
+      ],
+      "required_documents": [
+        "business_registration_proof"
+      ]
+    },
+    {
+      "node_id": "DEMO-002",
+      "title": "Business location check",
+      "rule_id": "DEMO-RULE-002",
+      "version": "1.0",
+      "conditions": [
+        {
+          "fact_id": "state",
+          "equals": "Uttar Pradesh"
+        }
+      ],
+      "required_documents": []
+    }
+  ]
+}

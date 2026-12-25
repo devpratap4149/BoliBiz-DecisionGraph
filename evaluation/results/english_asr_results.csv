@@ -1,0 +1,51 @@
+﻿sample,reference,prediction,wer,cer
+1,Our district Hasana was the land of the great Hoysala dynasty who ruled over this region from 11th to 14th century CE.,Our district Hasena was the land of the great Hoisella dynasty who ruled over this region from 11th to 14th century CE.,0.09090909090909091,0.03389830508474576
+2,There is a gradual shift in the mentality,there is a gradual shift in the mentality.,0.25,0.04878048780487805
+3,Wow,Wow!,1.0,0.3333333333333333
+4,Nipah virus belongs to  the,Nipah virus belongs to the,0.0,0.037037037037037035
+5,How much money is left in my Arunachal Pradesh Rural Bank account?,How much money is left in my Arunachal Pradesh Rural Bank account?,0.0,0.0
+6,Govinda has received 12 Filmfare Award nominations and 4 Zee Cine Awards.,Govinda has received 12 Filmfare Award Nominations and 4 Z-Cine Awards.,0.25,0.0547945205479452
+7,There are many big rivers,There are many big rivers.,0.2,0.04
+8,where it is joined by other branches to form the Brahmaputra,where it is joined by other branches to form the Brahmaputra.,0.09090909090909091,0.016666666666666666
+9,There have been many attempts recently to make sure that the people maintain their,But there have been many attempts recently to make sure that the people maintain their,0.14285714285714285,0.06097560975609756
+10,"Jammu, Samba, Kathua, Rajouri, Poonch","Jammu, Samba, Kathua, Rajori, Punch.",0.4,0.10810810810810811
+11,"Among the poets, I remember William Wordsworth, T.S.","Among the pets, I remember William Wordsworth, T.S.E. Lee.",0.375,0.15384615384615385
+12,What are the main social welfare and development programs and initiatives in your district?,Water the main social welfare and development programs and initiatives in your district.,0.21428571428571427,0.054945054945054944
+13,normal competitions what we have.,the normal competitions what we have.,0.2,0.12121212121212122
+14,what is an usual word and what is unusual words and phrases,what is an usual word and what is unusual words and phrases.,0.08333333333333333,0.01694915254237288
+15,see this track as my professionalism but I used to manage some time in writing as my,"he distract as my professionalism, but I used to manage some time in writing as my",0.23529411764705882,0.08333333333333333
+16,Can you speak 5 numbers,Can you speak five numbers?,0.4,0.21739130434782608
+17,Will I be able to pay using UPI apps on Hotstar website?,Will I be able to pay using UPI apps on our star website?,0.16666666666666666,0.07142857142857142
+18,Backward,Backward.,1.0,0.125
+19,define the word absolute,Define the word absolute.,0.5,0.08333333333333333
+20,Meghalaya is one of the less developed or underdeveloped states in northeastern India.,Meghalaya is one of the less developed or underdeveloped states in northeastern India.,0.0,0.0
+21,"literally feel how the people live in villages, how difficult their lives are, what all circumstances they go through, and I could sympathize with them.","could literally feel how the people live in villages, how difficult their lives are, what all circumstances they go through and I could sympathize with them.",0.08,0.046052631578947366
+22,it is something which gives you warmth and the flavours are very different from the kind of food we as North Indians eat.,"So, it is something which gives you warmth and the flavours are very different from the kind of food we as North Indians eat.",0.043478260869565216,0.03305785123966942
+23,it is not only restricted to school books the school goers are asked by their RSS appointed teachers to attend the RSS shakhas from a young age thus enabling the Sangh Parivar to indoctrinate young impressionable minds,"It is not only restricted to school books, the school goers are asked by their RSS appointed teachers to attend the RSS shakhas from a young age. Just enabling the sun parivar to indoctrinate young impressionable minds.",0.1891891891891892,0.05504587155963303
+24,"So, as in our state, the government is launching a lot of programs and schemes for business, dealers and owners to make the traditional way of business into digitalization as it is more easier","So, as in our state, the government is launching a lot of programs and schemes for business dealers and owners to make the traditional way of business into digitalization as it is more easier.",0.058823529411764705,0.010416666666666666
+25,"on each and every subject and he definitely deals with, handles all the good part of the happenings around the world.",on each and every subject and he definitely deals with handles all the good part of the happenings around the world.,0.047619047619047616,0.008547008547008548
+26,So these are some of the features of Mithila cooking.,"So, these are some of the features of Mithila cooking.",0.1,0.018867924528301886
+27,English breaks the communication barriers between people of diverse cultural backgrounds and it creates a new community where people come together and share their cultures and ideas with broader audience.,English breaks the communication barriers between people of driver's cultural background and it creates a new community where people come together and share their cultures and ideas with broader audience.,0.06666666666666667,0.0196078431372549
+28,Play,Please.,1.0,1.0
+29,Visual,visual,1.0,0.16666666666666666
+30,"And also, people speaking English have different accents in different regions.",And also people speaking English have different accents in different regions.,0.09090909090909091,0.01282051282051282
+31,"Education, Health, Care, Poverty, Reduction, Women's Empowerment","District, Education, Health, Care, Poverty, Reduction, Women's Empowerment",0.14285714285714285,0.15625
+32,source language,source language,0.0,0.0
+33,"trains,",dreams,1.0,0.7142857142857143
+34,Cat,Good.,1.0,1.6666666666666667
+35,"Through poetry, I can put my thoughts on a display more creatively.","Through poetry, I can put my thoughts on a display more creatively.",0.0,0.0
+36,The main food of,the main foot of,0.5,0.125
+37,who is physically challenged or disordered in real life but with the guts and a great contribution in the literature,"which is physically challenged or disorder in real life, but with the guts and a great contribution in the literature.",0.2,0.0603448275862069
+38,our local traditions and beliefs by giving an opportunity,or local traditions and beliefs by giving an opportunity.,0.2222222222222222,0.03508771929824561
+39,Are there any vaccination centres available in South Goa district for age group 18+ years,Are there any vaccination centers available in South Goa district for age group 18 plus years?,0.26666666666666666,0.0898876404494382
+40,hang on the rock. I find it useful and best because it helps me that we climb faster.,hang on the rock and I find it useful and best because it helped me how to climb faster.,0.2777777777777778,0.12941176470588237
+41,Can you list all the vaccination centres where First Dose of COVAXIN is available for age groups 15-17 years,Can you list all the vaccination centres where first dose of co-vaccine is available for age groups 15 to 17 years?,0.3684210526315789,0.1574074074074074
+42,and they went off into the space when earth was burning up or being destroyed,they went off into the space when earth was burning up or being destroyed.,0.13333333333333333,0.06493506493506493
+43,that I came here.,that I came here some.,0.5,0.29411764705882354
+44,send a complaint to consumer service of this company,Send a complaint to consumer service of this company.,0.2222222222222222,0.038461538461538464
+45,"In the university, I learned the technicalities of language since I am a linguistics student.","In the university, I learned the technicalities of language and I am a linguistics student.",0.06666666666666667,0.043010752688172046
+46,"embroidery. And there we use to teach us the basic embroidery patterns like running stage,",embroidery and there we used to teach us the basic embroidery patterns like running stitch,0.26666666666666666,0.07777777777777778
+47,Book a HP gas cylinder using my registered contact number 79083174897,Bokeh HPG cylinder using my registered contact number 790-8317-4897,0.45454545454545453,0.13043478260869565
+48,English was taught quite effectively by our teachers. They stressed upon the importance and use of grammar and the students were expected to give their 100% in learning the language.,English was taught quite effectively by our teachers. They stressed upon the importance and use of grammar and the students were expected to give their 100% in learning the language.,0.0,0.0
+49,the colleges of art literature,the Colleges of Art Literature.,0.6,0.13333333333333333
+50,"the change in season. For example, it is extremely cold during the winters and is extremely hot during the summer; so this shift",the change in season for example it is extremely cold during the winters and is extremely hot during the summer so this shift,0.17391304347826086,0.03125
